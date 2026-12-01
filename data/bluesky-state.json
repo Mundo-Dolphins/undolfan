@@ -1,7 +1,7 @@
 {
   "version": 1,
   "actor": "undolfan.mundodolphins.es",
-  "last_sync": "2026-12-01T09:06:09.933349387Z",
+  "last_sync": "2026-12-01T09:31:08.592935509Z",
   "roots": {
     "at://did:plc:2ita5o32hmjxhnzg4a7sxe73/app.bsky.feed.post/3lbudd4qcvk24": {
       "slug": "former-pro-bowl-lb-shaq-barrett-who-announced-his-retirement-from-the",
@@ -9573,6 +9573,18 @@
       "post_count": 5,
       "last_seen": "2026-12-01T09:06:09.933308631Z"
     },
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwj7d74k2y": {
+      "slug": "resumen-de-las-ruedas-de-prensa-de-los-miami-dolphins-ollie-gordon-ii",
+      "content_type": "article",
+      "post_count": 6,
+      "last_seen": "2026-12-01T09:31:08.52433357Z"
+    },
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkybse42x": {
+      "slug": "los-snap-count-del-partido-contra-jets",
+      "content_type": "article",
+      "post_count": 11,
+      "last_seen": "2026-12-01T09:31:08.592885014Z"
+    },
     "at://did:plc:dgktjhiwqjibyuwfzb2y43is/app.bsky.feed.post/3lbufkbwlvj2p": {
       "slug": "update-nfl-transactions-for-11-25-2024-nfltransactions-nflnews-nfl-nfl",
       "content_type": "short",
@@ -13080,6 +13092,23 @@
     "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lv4jjjwd2r": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lv4iw6rv2a",
     "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lv4jqsdu2z": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lv4iw6rv2a",
     "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lv4jxj762i": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lv4iw6rv2a",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwj7d74k2y": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwj7d74k2y",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwj7q56j2r": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwj7d74k2y",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwja4mlm2x": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwj7d74k2y",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwjajes62i": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwj7d74k2y",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwjavz3p2d": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwj7d74k2y",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwjbcsbf24": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwj7d74k2y",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkybse42x": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkybse42x",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkyiq2h23": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkybse42x",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkyvde62y": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkybse42x",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkzboux23": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkybse42x",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkzoizj2r": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkybse42x",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkzvllh2d": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkybse42x",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwl25ogp2i": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkybse42x",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwl2ek3z2r": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkybse42x",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwl2rbd62i": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkybse42x",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwl2yaxj2r": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkybse42x",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwl3euc723": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n3lwkybse42x",
     "at://did:plc:dgktjhiwqjibyuwfzb2y43is/app.bsky.feed.post/3lbufkbwlvj2p": "at://did:plc:dgktjhiwqjibyuwfzb2y43is/app.bsky.feed.post/3lbufkbwlvj2p",
     "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3lbxk2etufc2o": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3lbxk2etufc2o",
     "at://did:plc:ifg2jcjc5nlrfcsilgzyy6xw/app.bsky.feed.post/3lbzntxhuw32q": "at://did:plc:ifg2jcjc5nlrfcsilgzyy6xw/app.bsky.feed.post/3lbzntxhuw32q",
