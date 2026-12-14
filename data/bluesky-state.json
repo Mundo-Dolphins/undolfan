@@ -1,7 +1,7 @@
 {
   "version": 1,
   "actor": "undolfan.mundodolphins.es",
-  "last_sync": "2026-12-14T10:46:10.932216935Z",
+  "last_sync": "2026-12-14T19:01:15.832226899Z",
   "roots": {
     "at://did:plc:2ita5o32hmjxhnzg4a7sxe73/app.bsky.feed.post/3lbudd4qcvk24": {
       "slug": "former-pro-bowl-lb-shaq-barrett-who-announced-his-retirement-from-the",
@@ -9933,6 +9933,18 @@
       "post_count": 11,
       "last_seen": "2026-12-14T10:46:10.932162893Z"
     },
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n4nmjyx2722n": {
+      "slug": "jacob-rodriguez-es-el-unico-jugador-de-toda-la-nfl-que-suma-al-menos-1",
+      "content_type": "short",
+      "post_count": 1,
+      "last_seen": "2026-12-14T19:01:15.741663126Z"
+    },
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n4nmkgvkbs2n": {
+      "slug": "chukwuebuka-godrick-se-pierde-lo-que-resta-de-temporada-jeff-hafley-ha",
+      "content_type": "short",
+      "post_count": 1,
+      "last_seen": "2026-12-14T19:01:15.832180343Z"
+    },
     "at://did:plc:dgktjhiwqjibyuwfzb2y43is/app.bsky.feed.post/3lbufkbwlvj2p": {
       "slug": "update-nfl-transactions-for-11-25-2024-nfltransactions-nflnews-nfl-nfl",
       "content_type": "short",
@@ -13638,6 +13650,8 @@
     "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n4mqyygl7g25": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n4mqyvyrlq2y",
     "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n4mqyyr4nu2r": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n4mqyvyrlq2y",
     "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n4mqyz44ix2y": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n4mqyvyrlq2y",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n4nmjyx2722n": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n4nmjyx2722n",
+    "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n4nmkgvkbs2n": "at://did:plc:b4gbufyiqbgjgooeuz6hblpc/app.bsky.feed.post/3n4nmkgvkbs2n",
     "at://did:plc:dgktjhiwqjibyuwfzb2y43is/app.bsky.feed.post/3lbufkbwlvj2p": "at://did:plc:dgktjhiwqjibyuwfzb2y43is/app.bsky.feed.post/3lbufkbwlvj2p",
     "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3lbxk2etufc2o": "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3lbxk2etufc2o",
     "at://did:plc:ifg2jcjc5nlrfcsilgzyy6xw/app.bsky.feed.post/3lbzntxhuw32q": "at://did:plc:ifg2jcjc5nlrfcsilgzyy6xw/app.bsky.feed.post/3lbzntxhuw32q",
